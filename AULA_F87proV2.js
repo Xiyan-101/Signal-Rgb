@@ -8,7 +8,7 @@ export function Documentation() { return ""; }
 export function Type() { return "Hid"; }
 export function DeviceType() { return "keyboard"; }
 export function Size() { return [17, 6]; }
-export function ImageUrl() { return " "; }
+export function ImageUrl() { return "https://hub.aulacn.com/assets/black-CLsdyUt7.webp"; }
 
 // Anyone else talking to the keyboard fights us for the same HID interface.
 export function ConflictingProcesses() {
