@@ -7,7 +7,7 @@ export function Publisher() { return "hceve520 and Xiyan-101"; }
 export function Documentation() { return ""; }
 export function Type() { return "Hid"; }
 export function DeviceType() { return "keyboard"; }
-export function Size() { return [16, 6]; }
+export function Size() { return [17, 6]; }
 export function ImageUrl() { return " "; }
 
 // Anyone else talking to the keyboard fights us for the same HID interface.
@@ -111,7 +111,7 @@ export class AULAF87ProV2_Device_Protocol {
 		const info = device.getDeviceInfo() || {};
 		device.log(`AULAF87ProV2 detected: ${info.product || "unknown product"}`);
 		device.setName(this.Config.DeviceName);
-		device.setSize([16, 6]);
+		device.setSize([17, 6]);
 
 		try {
 			const hidInfo = device.getHidInfo ? device.getHidInfo() : null;
