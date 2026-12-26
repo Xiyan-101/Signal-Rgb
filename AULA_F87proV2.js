@@ -19,7 +19,6 @@ export function ConflictingProcesses() {
  * Control interface is MI_03 / usage 0x61 on both transports; only the usage
  * page differs:
  *   wired  0x2738 -> 0xFF68
- *   2.4G   0xfefc -> 0xFF60   (verified on hardware)
  */
 export function Validate(endpoint) {
 	return endpoint.usage === 0x0061
