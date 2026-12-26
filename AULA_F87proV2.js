@@ -7,8 +7,8 @@ export function Publisher() { return "hceve520 and Xiyan-101"; }
 export function Documentation() { return ""; }
 export function Type() { return "Hid"; }
 export function DeviceType() { return "keyboard"; }
-export function Size() { return [17, 6]; }
-export function ImageUrl() { return "https://static.driveall.cn/static/keyboards/AULAF87ProV2.png"; }
+export function Size() { return [16, 6]; }
+export function ImageUrl() { return " "; }
 
 // Anyone else talking to the keyboard fights us for the same HID interface.
 export function ConflictingProcesses() {
@@ -112,7 +112,7 @@ export class AULAF87ProV2_Device_Protocol {
 		const info = device.getDeviceInfo() || {};
 		device.log(`AULAF87ProV2 detected: ${info.product || "unknown product"}`);
 		device.setName(this.Config.DeviceName);
-		device.setSize([17, 6]);
+		device.setSize([16, 6]);
 
 		try {
 			const hidInfo = device.getHidInfo ? device.getHidInfo() : null;
@@ -379,12 +379,12 @@ const AULAF87ProV2_LAYOUT = {
 		"Left Ctrl", "Win", "Left Alt", "Space", "Right Alt", "Fn", "Menu", "Right Ctrl",       "Left Arrow", "Down Arrow", "Right Arrow",
 	],
 	positions: [
-		[0, 0], 		[2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0], [11, 0], [12, 0], [13, 0], [14, 0], [15, 0], [16, 0], [17, 0],
-		[0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [14, 1], [15, 1], [16, 1], [17, 1],
-		[0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [10, 2], [11, 2], [12, 2], [14, 2], [15, 2], [16, 2], [17, 2],
-		[0, 3], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [6, 3], [7, 3], [8, 3], [9, 3], [10, 3], [11, 3], [13, 3],
-				[1, 4], [2, 4], [3, 4], [4, 4], [5, 4], [6, 4], [7, 4], [8, 4], [9, 4], [10, 4], [11, 4], [13, 4], 					 [16, 4],
-		[0, 5], [1, 5],			[3, 5],					[6, 5], 						[10, 5], [11, 5], [13, 5], [14, 5], [15, 5], [16, 5], [17, 5],
+		[0, 0], 		[2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0], [10, 0], [11, 0], [12, 0], [13, 0],	[14, 0], [15, 0], [16, 0],
+		[0, 1], [1, 1], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [13, 1], [14, 1], [15, 1], [16, 1],
+		[0, 2], [1, 2], [2, 2], [3, 2], [4, 2], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [10, 2], [11, 2], [12, 2], [13, 2], [14, 2], [15, 2], [16, 2],
+		[0, 3], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [6, 3], [7, 3], [8, 3], [9, 3], [10, 3], [11, 3], 		   [13, 3],
+		[0, 4],			[2, 4], [3, 4], [4, 4], [5, 4], [6, 4], [7, 4], [8, 4], [9, 4], [10, 4], [11, 4], 		   [13, 4], 		 [15, 4],
+		[0, 5], [1, 5],	[2, 5],					[6, 5], 								[10, 5], [11, 5], [12, 5], [13, 5], [14, 5], [15, 5], [16, 5],
 	],
 };
 
