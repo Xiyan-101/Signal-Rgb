@@ -1,7 +1,7 @@
 export function Name() { return "AULAF87ProV2"; }
 export function Version() { return "1.1.0"; }
 export function VendorId() { return 0x38a6; }
-// 0x2738 = wired, 0xfefc = 2.4G dongle
+// 0x2738 = wired
 export function ProductId() { return 0x2738; }
 export function Publisher() { return "hceve520 and Xiyan-101"; }
 export function Documentation() { return ""; }
